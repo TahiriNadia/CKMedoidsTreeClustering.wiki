@@ -6,11 +6,15 @@ when merging multiple gene trees into a single species tree. The single species
 tree can be inferred by the trees when the taxa are identical (i.e. consensus tree
 problem) or when the taxa are different (i.e. supertree problem). In this study, we
 are interested exclusively in the case of consensus tree problem.
+
+
 Results: In this paper, we dene a new fast heuristic method for building
 multiple consensus trees using k-medoids. We introduce two specic version of
 Silhouette and Calinski-Harabasz indexes adapted for tree clustering. The
 objective function relocates each element on their best clusters in _k_ clusters and
 the criterion chooses the optimal number of clusters K in the dataset.
+
+
 Conclusions: Clustering Phylogeny Trees using k-medoids should provide a
 useful framework for classifying phylogeny trees. We validated the method with
 simulated data (i.e. random trees) and with the real dataset (i.e. 47 gene trees of
@@ -20,5 +24,8 @@ large genomic and phylogeny datasets. The program, Clustering Phylogeny Trees
 version consensus tree, written in C/C++ was made freely available for the
 research community (it can be downloaded from
 https://github.com/TahiriNadia/Clustering Phylogenetic trees).
+
+
+
 Keywords: Cluster validity index; consensus tree; _k_-medoids clustering;
 phylogenetic tree; Robinson and Foulds topological distance
